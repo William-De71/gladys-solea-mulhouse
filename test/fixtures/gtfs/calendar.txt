@@ -1,0 +1,3 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+11936:19-26-127,1,1,1,1,1,1,1,20261205,20270619
+11936:20-26-127,1,1,1,1,1,1,1,20261205,20270619

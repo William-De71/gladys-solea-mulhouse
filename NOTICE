@@ -1,0 +1,17 @@
+Gladys Soléa Mulhouse integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of Soléa, the public transport of Mulhouse
+Alsace Agglomération (m2A), published by Fluo Grand Est on
+https://transport.data.gouv.fr/datasets/fr-200052264-t0014-0000-1
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Soléa,
+Mulhouse Alsace Agglomération, Fluo Grand Est. The widgets show the source
+(Soléa) and the time of each reading. The files under test/fixtures are
+extracts of these data, kept under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Soléa, Mulhouse Alsace Agglomération, Fluo Grand Est or the Région Grand Est.

@@ -1,0 +1,2 @@
+feed_publisher_name,feed_start_date,feed_end_date,feed_version,feed_lang,feed_publisher_url
+Soléa - Mulhouse,20261202,20270625,20261202,fr,http://fluo.grandest.fr

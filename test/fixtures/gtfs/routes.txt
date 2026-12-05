@@ -1,0 +1,47 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color
+10,237,10,Vignerons - Ste-Ursule,,3,,896EAA,FFFFFF
+11,237,11,Gare Centrale - Centre Nautique,,3,,624528,FFFFFF
+12,237,12,Hohmatten - Lefebvre,,3,,F19FC1,000000
+14,237,14,Lutterbach - CCI Campus,,3,,FF8040,
+15,237,15,Lefebvre - Sausheim Mairie/Ste Barbe,,3,,00A3E2,FFFFFF
+16,237,16,Mer Rouge - Osenbach,,3,,2E4191,FFFFFF
+91,237,1,Gare Centrale - Châtaignier,,0,,BE0013,FFFFFF
+92,237,2,Coteaux - Nouveau Bassin,,0,,FFD910,000000
+94,237,3,Lutterbach Gare - Gare Centrale,,0,,009234,FFFFFF
+13,237,13,Hôpital E.Muller - Campanule,,3,,AAB300,FFFFFF
+8,237,8,Chevreuils - Place de Thiers,,3,,FFED00,000000
+9,237,9,Kingersheim Usines - Rotonde/St-Jean,,3,,008836,FFFFFF
+C4,237,C4,Châtaignier - Ste-Barbe,,3,,BD112F,FFFFFF
+C5,237,C5a,Jonq. > Lef. > Cité adm. > Dornach > Gare > Jonq.,,3,,F29400,FFFFFF
+C6,237,C6,Collines IKEA - Carrefour Île Napoléon / Espale,,3,,E2007A,FFFFFF
+C7,237,C7,Lesage - Hôpital E. Muller,,3,,33AFE0,FFFFFF
+93,237,TT,Thann St-Jacques - Gare Centrale,,0,,B2C602,000000
+17,237,Zone9,Lutterbach Gare - Allée du Chene,,3,,B50AFF,FFFFFF
+18,237,18,Bel Air - Super U,,3,,4AFF8A,FFFFFF
+50,237,50,REININGUE Château d'Eau - MULHOUSE Rattachement,,3,,FFFFFF,007F7F
+51,237,51,ZILLISHEIM Clair Horizon - MULHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+52,237,52,GALFINGUE Triv.-F. / MORSCH. Campan. - MULH. Univ.,,3,,FFFFFF,007F7F
+53,237,53,WITTELSH. Graffenwald - BOLLWILLER Bollwiller Gare,,3,,FFFFFF,007F7F
+54,237,54,BOLLWILLER Elsass - MULHOUSE Rattachement,,3,,FFFFFF,007F7F
+55,237,55,RIXH.-HABSH. C. Nautique - MULHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+56,237,56,DIETWILLER St-Wendelin - MULHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+57,237,57,STEINB.-LE-BAS Stiermatt - MULHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+58,237,58,BANTZ. Bantzenheim Nord - MULHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+59,237,59,KEMBS Kembs Prés - MUHOUSE Gare Centrale,,3,,FFFFFF,007F7F
+200,237,200,Soléa Scolaire - College du Nonnenbruch,,3,,005F27,FFFFFF
+201,237,201,Soléa Scolaire - Colleges A. Franck et St-Exupéry,,3,,0D3880,FFFFFF
+202,237,202,Soléa Scolaire - Lycée Amélie Zurcher,,3,,8A6DAE,FFFFFF
+203,237,203,Soléa Scolaire - College Ste-Ursule,,3,,CD8354,FFFFFF
+204,237,204,Soléa Scolaire - Ecole Lyautey,,3,,FFDD00,000000
+205,237,205,Soléa Scolaire - Colleges Pagnol et Don Bosco,,3,,E6007E,FFFFFF
+206,237,206,Soléa Scolaire - College Pflimlin,,3,,2BB6AA,FFFFFF
+207,237,207,Soléa Scolaire - College Ulrich,,3,,B80D7F,FFFFFF
+208,237,208,Soléa Scolaire - College et Lycée Jeanne d'Arc,,3,,AAB503,FFFFFF
+209,237,209,Soléa Scolaire - College Gambetta,,3,,F9B000,FFFFFF
+211,237,211,Soléa Scolaire - Lycées Lambert et Lavoisier,,3,,21BBEF,FFFFFF
+212,237,212,Soléa Scolaire - Episcopal,,3,,F39200,FFFFFF
+214,237,214,Soléa Scolaire - College Zola,,3,,009640,FFFFFF
+215,237,215,Soléa Scolaire - College Monod,,3,,E30613,FFFFFF
+216,237,216,Soléa Scolaire - College Péguy,,3,,F29FC5,FFFFFF
+217,237,217,Soléa Scolaire - College Mermoz,,3,,79AC2B,FFFFFF
+33,237,33,ChronoPro - Parc des Collines - Bel Air,,3,,93D5F6,
